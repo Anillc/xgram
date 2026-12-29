@@ -1,6 +1,6 @@
 {
   inputs.crossgram = {
-    url = "github:std-microblock/crossgram/pull/19/head";
+    url = "github:std-microblock/crossgram";
     flake = false;
   };
   outputs = inputs@{
@@ -48,7 +48,7 @@
         yarnOfflineCache = pkgs.yarn-berry.fetchYarnBerryDeps {
           src = crossgram;
           missingHashes = ./missing-hashes.json;
-          hash = "sha256-TIuFaxbFGp/8iGvZrnTC9mzcMVzyiFq0lTOns4zav0k=";
+          hash = "sha256-GiRf3A4+UQiIeB05dMAEfSDoBVN31y6/2GmPA2WAkCA=";
         };
 
         YARN_ENABLE_SCRIPTS = "0";
