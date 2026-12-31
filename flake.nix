@@ -1,6 +1,6 @@
 {
   inputs.crossgram = {
-    url = "github:std-microblock/crossgram/pull/34/head";
+    url = "github:std-microblock/crossgram";
     flake = false;
   };
   outputs = inputs@{
@@ -102,7 +102,7 @@
         nativeBuildInputs = with pkgs; [ nodejs yarn-berry cacert ];
 
         outputHashMode = "recursive";
-        outputHash = "sha256-5voxEqioCClptlKI1L53s55CkwX0aBuhN+WkisA15u4=";
+        outputHash = "sha256-aUwLiI+c8vEQNJS6iPt09iTrbDG4d5TcjEiVKHoT8Ec=";
         dontFixup = true;
 
         YARN_ENABLE_SCRIPTS = "0";

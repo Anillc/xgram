@@ -260,7 +260,6 @@ __metadata:
     "@cordisjs/unyaml": "npm:^2.0.3"
     "@mtproto-relay/bridge": "file:./tarballs/mtproto-relay-bridge-0.1.0.tgz"
     "@mtproto-relay/debug-scripts": "file:./tarballs/mtproto-relay-debug-scripts-0.1.0.tgz"
-    "@mtproto-relay/group-auto-kick": "file:./tarballs/mtproto-relay-group-auto-kick-0.1.0.tgz"
     "@mtproto-relay/history-backfill": "file:./tarballs/mtproto-relay-history-backfill-0.1.0.tgz"
     "@mtproto-relay/merged-forward": "file:./tarballs/mtproto-relay-merged-forward-0.1.0.tgz"
     "@mtproto-relay/mtproto": "file:./tarballs/mtproto-relay-mtproto-0.1.0.tgz"
@@ -275,8 +274,6 @@ __metadata:
     "@mtproto-relay/platform-satori": "file:./tarballs/mtproto-relay-platform-satori-0.1.0.tgz"
     "@mtproto-relay/platform-static": "file:./tarballs/mtproto-relay-platform-static-0.1.0.tgz"
     "@mtproto-relay/platform-wechat": "file:./tarballs/mtproto-relay-platform-wechat-0.1.0.tgz"
-    "@mtproto-relay/plugin-webui-auth": "file:./tarballs/mtproto-relay-plugin-webui-auth-0.1.0.tgz"
-    "@mtproto-relay/plugin-webz": "file:./tarballs/mtproto-relay-plugin-webz-0.1.0.tgz"
     "@mtproto-relay/qq-flash-transfer-bot": "file:./tarballs/mtproto-relay-qq-flash-transfer-bot-0.1.0.tgz"
     "@mtproto-relay/satori-exporter": "file:./tarballs/mtproto-relay-satori-exporter-0.1.0.tgz"
     "@mtproto-relay/telegram-bot-api": "file:./tarballs/mtproto-relay-telegram-bot-api-0.1.0.tgz"
@@ -398,7 +395,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cordisjs/plugin-database@npm:^4.0.0, @cordisjs/plugin-database@npm:^4.1.1":
+"@cordisjs/plugin-database@npm:^4.1.1":
   version: 4.2.0
   resolution: "@cordisjs/plugin-database@npm:4.2.0"
   dependencies:
@@ -1659,14 +1656,14 @@ __metadata:
 
 "@mtproto-relay/bridge@file:./tarballs/mtproto-relay-bridge-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/bridge@file:./tarballs/mtproto-relay-bridge-0.1.0.tgz#./tarballs/mtproto-relay-bridge-0.1.0.tgz::hash=f33fd0&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/bridge@file:./tarballs/mtproto-relay-bridge-0.1.0.tgz#./tarballs/mtproto-relay-bridge-0.1.0.tgz::hash=a27383&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
+    "@fuman/utils": "npm:^0.0.21"
     "@mtcute/core": "npm:^0.32.1"
     "@mtcute/tl-runtime": "npm:^0.32.0"
     "@mtproto-relay/mtproto": "npm:0.1.0"
     "@mtproto-relay/update-store": "npm:0.1.0"
     "@mtproto-relay/update-store-memory": "npm:0.1.0"
-    cron: "npm:^4.4.0"
     jsqr: "npm:^1.4.0"
     linkify-it: "npm:^6.1.0"
     long: "npm:^5.3.2"
@@ -1675,54 +1672,52 @@ __metadata:
   peerDependencies:
     "@cordisjs/plugin-database": ^4.0.0
     "@cordisjs/plugin-server": ^1.6.0
+    "@cordisjs/plugin-timer": ^1.1.2
     cordis: ^4.0.0-rc.5
     cordis-webui-react: 0.1.0
-  checksum: 10c0/e391bb9a736bc436d7c61fb962e830cd7cd0d986fa1feaef6664e111e69219ebf3cc345bda9e9b75b894c869770aaeb25e4890a7ad81a990fd20ce87ccd0476e
+  peerDependenciesMeta:
+    "@cordisjs/plugin-server":
+      optional: true
+    cordis-webui-react:
+      optional: true
+  checksum: 10c0/188495dc082f379e18027dcbaa7b0b0e2447772496e205cde22c29439d35aa4adf8c48ebc936ae669a621d4c2ff5649ad52982a2784f98c4e094a5ea8b7d4b02
   languageName: node
   linkType: hard
 
 "@mtproto-relay/debug-scripts@file:./tarballs/mtproto-relay-debug-scripts-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/debug-scripts@file:./tarballs/mtproto-relay-debug-scripts-0.1.0.tgz#./tarballs/mtproto-relay-debug-scripts-0.1.0.tgz::hash=9a945d&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/debug-scripts@file:./tarballs/mtproto-relay-debug-scripts-0.1.0.tgz#./tarballs/mtproto-relay-debug-scripts-0.1.0.tgz::hash=097006&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     chokidar: "npm:^4.0.3"
     schemastery: "npm:^3.18.0"
     tsx: "npm:@cordiverse/tsx@4.19.3-fix.3"
   peerDependencies:
+    "@cordisjs/plugin-timer": ^1.1.2
     cordis: ^4.0.0-rc.7
-  checksum: 10c0/9d1dd6ecc16d3df3d0e6ecc4a79a6b39e831954023a6c685aa3d6c6ee2b5fcfde0f98e00d2305724dc472ae254ad7694fbab6cda1d0cc2774f002c5e540b4ebd
-  languageName: node
-  linkType: hard
-
-"@mtproto-relay/group-auto-kick@file:./tarballs/mtproto-relay-group-auto-kick-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
-  version: 0.1.0
-  resolution: "@mtproto-relay/group-auto-kick@file:./tarballs/mtproto-relay-group-auto-kick-0.1.0.tgz#./tarballs/mtproto-relay-group-auto-kick-0.1.0.tgz::hash=98eafa&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
-  dependencies:
-    "@cordisjs/plugin-database": "npm:^4.0.0"
-    "@mtproto-relay/bridge": "npm:0.1.0"
-    schemastery: "npm:^3.18.0"
-  peerDependencies:
-    cordis: ^4.0.0-rc.5
-  checksum: 10c0/14922ed2c0f528d5d3af72ebc7cdf9dca947b93bd8dad2b5b678520947df5e33d8e65e144670c99aeb7ff6841a9f94e74a45fc8d7dfeccfc6d1311074081a24f
+  checksum: 10c0/b28271b2db3d3592d196bbe28af924c86c16367480764804bec46c42c8201d1b16f5b5677e500e1bd237b77eff7b73287b9bb021ec91dc359fb34d386354c487
   languageName: node
   linkType: hard
 
 "@mtproto-relay/history-backfill@file:./tarballs/mtproto-relay-history-backfill-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/history-backfill@file:./tarballs/mtproto-relay-history-backfill-0.1.0.tgz#./tarballs/mtproto-relay-history-backfill-0.1.0.tgz::hash=328af2&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/history-backfill@file:./tarballs/mtproto-relay-history-backfill-0.1.0.tgz#./tarballs/mtproto-relay-history-backfill-0.1.0.tgz::hash=464d38&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     schemastery: "npm:^3.18.0"
   peerDependencies:
+    "@cordisjs/plugin-timer": ^1.1.2
     "@mtproto-relay/bridge": 0.1.0
     cordis: ^4.0.0-rc.5
     cordis-webui-react: 0.1.0
-  checksum: 10c0/c08cf26fcf640c111daa54ceb861c6d7e4dee3308e59380315a318d541d0ea10b113a06283cdfc5710d19d9408433f692abeb643f8e980b547b8d878aaf91344
+  peerDependenciesMeta:
+    cordis-webui-react:
+      optional: true
+  checksum: 10c0/24bd0e17ba4fdae80cc1257e821a18ab878d1cb43c2cf6cc453af5b1bd2e967aac45becc3ed20eb9d7eac053ef0e4e55a35c9dec353d4a3d4a4354c72674fcf3
   languageName: node
   linkType: hard
 
 "@mtproto-relay/merged-forward@file:./tarballs/mtproto-relay-merged-forward-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/merged-forward@file:./tarballs/mtproto-relay-merged-forward-0.1.0.tgz#./tarballs/mtproto-relay-merged-forward-0.1.0.tgz::hash=af1a43&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/merged-forward@file:./tarballs/mtproto-relay-merged-forward-0.1.0.tgz#./tarballs/mtproto-relay-merged-forward-0.1.0.tgz::hash=451a03&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtcute/core": "npm:^0.32.1"
     "@mtproto-relay/bridge": "npm:0.1.0"
@@ -1730,54 +1725,56 @@ __metadata:
     long: "npm:^5.3.2"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/967fea4ab220d3dc559aa3e6b3798ca01e0d18bb448f75fedea82ca4ea6fb14a1a2e9f3848975c71ba722c65e1c4ef20f1033877b91832dc61502a7b49589564
+  checksum: 10c0/3cc8361f54599bf0b2bf4e3552cefdf51f299452db07d439bf773f9cd4de8a6647d884dd4b3e9f4be1273de5685e08644b94f1535b4961214265e82d46370473
   languageName: node
   linkType: hard
 
 "@mtproto-relay/mtproto-debug@file:./tarballs/mtproto-relay-mtproto-debug-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/mtproto-debug@file:./tarballs/mtproto-relay-mtproto-debug-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-debug-0.1.0.tgz::hash=98a7b4&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/mtproto-debug@file:./tarballs/mtproto-relay-mtproto-debug-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-debug-0.1.0.tgz::hash=a9bd60&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     long: "npm:^5.3.2"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     "@cordisjs/plugin-server": ^1.6.2
+    "@cordisjs/plugin-timer": ^1.1.2
     "@mtproto-relay/mtproto": 0.1.0
     cordis: ^4.0.0-rc.5
     cordis-webui-react: 0.1.0
-  checksum: 10c0/9ddcd22964f3f56bef32c8a2fe5d39ac8873e2c81243bd0af773f504dc3623f9d1850b7a272d405ddeffb7cd9b3da4fcd59be08c3f8d02445c1d25b8709605d0
+  checksum: 10c0/76f1c4c6ea39006209696b855496d8c0435fb45b00fdec4b832b1002423c007c5ffc1018dd3966a26854ebab4470ff0188fa3152ef0ffabfbeeb1a15ec0e09e0
   languageName: node
   linkType: hard
 
 "@mtproto-relay/mtproto-e2e-client@file:./tarballs/mtproto-relay-mtproto-e2e-client-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/mtproto-e2e-client@file:./tarballs/mtproto-relay-mtproto-e2e-client-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-e2e-client-0.1.0.tgz::hash=c0cf7a&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/mtproto-e2e-client@file:./tarballs/mtproto-relay-mtproto-e2e-client-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-e2e-client-0.1.0.tgz::hash=c3a5ba&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtcute/core": "npm:^0.32.1"
     "@mtcute/node": "npm:^0.32.1"
     tsx: "npm:@cordiverse/tsx@4.19.3-fix.3"
-  checksum: 10c0/386e73bf391c0cb90fcc2c2a62ff07fce1b66ab4a45ac36b2328f1e00da2d3725b8ec6931df02b1c2013c4f1187a8c04238311907555fc2a31825e537b978b73
+  checksum: 10c0/7750c62c169aa36c1fd9dcd744ada9765cdc37a1b8322db585528ee7c3d62de761d21ca4ef67e6354dc1bb83125c844e2a8a58e044435c21d32dba1abd9ba96e
   languageName: node
   linkType: hard
 
 "@mtproto-relay/mtproto-statistics@file:./tarballs/mtproto-relay-mtproto-statistics-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/mtproto-statistics@file:./tarballs/mtproto-relay-mtproto-statistics-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-statistics-0.1.0.tgz::hash=7a0e86&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/mtproto-statistics@file:./tarballs/mtproto-relay-mtproto-statistics-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-statistics-0.1.0.tgz::hash=974d3e&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     react-is: "npm:^19.3.1"
     recharts: "npm:^3.10.1"
     schemastery: "npm:^3.18.0"
   peerDependencies:
+    "@cordisjs/plugin-timer": ^1.1.2
     "@mtproto-relay/mtproto": 0.1.0
     cordis: ^4.0.0-rc.5
     cordis-webui-react: 0.1.0
-  checksum: 10c0/d43f1c6528f65aa8d31b0b78d4628c199e8948622d11a465b9b88b56047ac9cbbca380eaeaa17a96394d28efef6cf91d663222531921ba5a8326f7fba22a639d
+  checksum: 10c0/56c61a4ac1e341f223dd2471a58e73ce5b6173f12a1a3ec568579f4d19b04b6e88b3ef9ed45dadacde5b9e11bdf1a3f9dce115e28384e2d2de796cdfb41b1806
   languageName: node
   linkType: hard
 
 "@mtproto-relay/mtproto@file:./tarballs/mtproto-relay-mtproto-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/mtproto@file:./tarballs/mtproto-relay-mtproto-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-0.1.0.tgz::hash=693267&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/mtproto@file:./tarballs/mtproto-relay-mtproto-0.1.0.tgz#./tarballs/mtproto-relay-mtproto-0.1.0.tgz::hash=197644&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@fuman/io": "npm:^0.0.21"
     "@fuman/utils": "npm:^0.0.21"
@@ -1789,26 +1786,31 @@ __metadata:
     schemastery: "npm:^3.18.0"
     ws: "npm:^8.21.3"
   peerDependencies:
+    "@cordisjs/plugin-server": ^1.6.0
+    "@cordisjs/plugin-timer": ^1.1.2
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/763fcfcb9762934cd42892a39d950576d677d19bc2083c39a50777e55625b06ec50676057d7b574f09053969231342ab1140247795bf3b11620366d4e3b61a88
+  peerDependenciesMeta:
+    "@cordisjs/plugin-server":
+      optional: true
+  checksum: 10c0/dc9ed17a907d3f8ed67faf4011dae0eb6ca6cc4a12261b32a1767ec515454eef1b91f715fb013012ad931b7dd32bbd97f6ee53825af83dbe8fd8ef2b3d2e376e
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-admin-bot@file:./tarballs/mtproto-relay-platform-admin-bot-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-admin-bot@file:./tarballs/mtproto-relay-platform-admin-bot-0.1.0.tgz#./tarballs/mtproto-relay-platform-admin-bot-0.1.0.tgz::hash=7cd5c2&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-admin-bot@file:./tarballs/mtproto-relay-platform-admin-bot-0.1.0.tgz#./tarballs/mtproto-relay-platform-admin-bot-0.1.0.tgz::hash=5346b1&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/4c8af1846af8900b5c3a27656ebf7c45988698102066d49b4c7b3c76d64e137eacc53d0a52c6a408c5562e5cc1f374d955107075f89458227acbfac3b32ff17e
+  checksum: 10c0/9114851a8342d923215f6c33f8cb23a5b83ac593fc290feee0e9ce0570c89e3a2d2a9d87d2f9707455a7318aff99ef85af37b8189106d528e01f4117da73edef
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-discord@file:./tarballs/mtproto-relay-platform-discord-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-discord@file:./tarballs/mtproto-relay-platform-discord-0.1.0.tgz#./tarballs/mtproto-relay-platform-discord-0.1.0.tgz::hash=ec6dc7&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-discord@file:./tarballs/mtproto-relay-platform-discord-0.1.0.tgz#./tarballs/mtproto-relay-platform-discord-0.1.0.tgz::hash=0d4d85&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     discord.js-selfbot-v13: "npm:^3.7.1"
@@ -1817,42 +1819,48 @@ __metadata:
     undici: "npm:^8.10.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/f91707e07ca358f87099334d040ff351571681d983368497c5e49e81670e16a5097283c3700d9d0b15dd39932471a83ab54da46abccbae28e119a3d4e7b80f3a
+  checksum: 10c0/cae5f80390f0f8d41add876a7f453686f3c2e3397219ddd77f5e4e9b5b356fb654c0fb7289036dc710bbecdc1795036d51eff983dab252f260c84fbac870e55b
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-lark@file:./tarballs/mtproto-relay-platform-lark-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-lark@file:./tarballs/mtproto-relay-platform-lark-0.1.0.tgz#./tarballs/mtproto-relay-platform-lark-0.1.0.tgz::hash=1ae079&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-lark@file:./tarballs/mtproto-relay-platform-lark-0.1.0.tgz#./tarballs/mtproto-relay-platform-lark-0.1.0.tgz::hash=1a77b8&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
-    "@cordisjs/plugin-database": "npm:^4.0.0"
     "@larksuiteoapi/node-sdk": "npm:^1.76.0"
     "@mtproto-relay/bridge": "npm:0.1.0"
     https-proxy-agent: "npm:^9.1.0"
     schemastery: "npm:^3.18.0"
     undici: "npm:^8.10.0"
   peerDependencies:
+    "@cordisjs/plugin-database": ^4.0.0
+    "@cordisjs/plugin-server": ^1.6.0
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/80bdf7bd981beaed70014df7c329cbc087a87e6fe389a763a3dbe46dd9a3a07ad75622555c69efb1a8a7ca7154100c5536448f8277a66e5693d34909e1ff918c
+  peerDependenciesMeta:
+    "@cordisjs/plugin-database":
+      optional: true
+    "@cordisjs/plugin-server":
+      optional: true
+  checksum: 10c0/e3b294cdc89a5f023c2347e13aab4a36ab844b26b7ce219c01fe35a4073183594974cc0b24d734275abf5797505481982620b4b93884b507a1f6f973f126535f
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-matrix@file:./tarballs/mtproto-relay-platform-matrix-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-matrix@file:./tarballs/mtproto-relay-platform-matrix-0.1.0.tgz#./tarballs/mtproto-relay-platform-matrix-0.1.0.tgz::hash=afc7a2&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-matrix@file:./tarballs/mtproto-relay-platform-matrix-0.1.0.tgz#./tarballs/mtproto-relay-platform-matrix-0.1.0.tgz::hash=87edbb&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
     undici: "npm:^8.10.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/32725edd1074cd03395099544520ceab303a3d5a37f085528d8e5e23b1417f7d7adf44e211a21463984e6119201eb22961e1e409cefd24786c5adda0b14894ca
+  checksum: 10c0/49b75f89d25d1f54d59325e23c9627722e0d34bb1fb49ec19492ef3dac6426e7f5e0e4153f6138ecf0588e4c93bbcd9dd09d18bb32a60d79f9d32fed7b27e53a
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-qqnt@file:./tarballs/mtproto-relay-platform-qqnt-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-qqnt@file:./tarballs/mtproto-relay-platform-qqnt-0.1.0.tgz#./tarballs/mtproto-relay-platform-qqnt-0.1.0.tgz::hash=92ba9b&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-qqnt@file:./tarballs/mtproto-relay-platform-qqnt-0.1.0.tgz#./tarballs/mtproto-relay-platform-qqnt-0.1.0.tgz::hash=66ade2&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@bufbuild/protobuf": "npm:^2.14.0"
     "@mtproto-relay/bridge": "npm:0.1.0"
@@ -1863,13 +1871,13 @@ __metadata:
   peerDependencies:
     "@cordisjs/plugin-database": ^4.0.0
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/a134c41720807f50a9b01e0ad0ba0db5b16d7aa827f0b812995e8279737ae70e1f1a208c75cff002a9b32cf50f3d09d2fdb4df81badca6cdaae4d794cd2abd7d
+  checksum: 10c0/af07c98beeea984cdc2b5f9caa3674e3c6800a35e5397e64a88467428ecb1e4f992f029bafbd00602fffb1a3e60a8ddcfc065d42dc04f42e488fdb425ab4b74a
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-satori@file:./tarballs/mtproto-relay-platform-satori-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-satori@file:./tarballs/mtproto-relay-platform-satori-0.1.0.tgz#./tarballs/mtproto-relay-platform-satori-0.1.0.tgz::hash=aa5a04&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-satori@file:./tarballs/mtproto-relay-platform-satori-0.1.0.tgz#./tarballs/mtproto-relay-platform-satori-0.1.0.tgz::hash=faa3b1&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
@@ -1877,100 +1885,78 @@ __metadata:
     "@cordisjs/plugin-http": ^1.5.0
     "@satorijs/core": ^4.6.0
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/a1df70d39ea99a3615db1f0420b2d2300981fa35e9becaae95a9e6a9173cd38d895ad6ceadada3ab719e795f173ecdb5a254e0f73604d791ca7c6cde04d9a5d1
+  checksum: 10c0/816f841b39022be28499ffee074b615a16a517ed314fb1ce5f7db4003286ca33f5446abd8d3628e80c79e1b34d6aeef8d7d691b9aa46fb062cb20de4f3db3026
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-static@file:./tarballs/mtproto-relay-platform-static-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-static@file:./tarballs/mtproto-relay-platform-static-0.1.0.tgz#./tarballs/mtproto-relay-platform-static-0.1.0.tgz::hash=fba11f&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-static@file:./tarballs/mtproto-relay-platform-static-0.1.0.tgz#./tarballs/mtproto-relay-platform-static-0.1.0.tgz::hash=2a4150&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/1481e22dd2fa3e0e7295c9f06d9ac49884fdfc8308bd3cdc5cefb04f013435a238e460ae4dd44f17908e34cbba3f4341bfffe50aa987e7ef7f34e0ecc58f6596
+  checksum: 10c0/03b9da09737df83ff3217639e514c940d313eb967de543b4794457b67399f29d5dc074551b89395bdcd0edd8c11a4f15483e883b7f6491070b30dd6b9cedd64a
   languageName: node
   linkType: hard
 
 "@mtproto-relay/platform-wechat@file:./tarballs/mtproto-relay-platform-wechat-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/platform-wechat@file:./tarballs/mtproto-relay-platform-wechat-0.1.0.tgz#./tarballs/mtproto-relay-platform-wechat-0.1.0.tgz::hash=188437&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/platform-wechat@file:./tarballs/mtproto-relay-platform-wechat-0.1.0.tgz#./tarballs/mtproto-relay-platform-wechat-0.1.0.tgz::hash=d3e7ff&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/e0bd23478a86f9c6b99996f00ad930de3c4bd459c427cd0650f411511d06d4ea951beb589236fefefb5a61f45059948708242800659967fa6777688b647a1a0c
-  languageName: node
-  linkType: hard
-
-"@mtproto-relay/plugin-webui-auth@file:./tarballs/mtproto-relay-plugin-webui-auth-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
-  version: 0.1.0
-  resolution: "@mtproto-relay/plugin-webui-auth@file:./tarballs/mtproto-relay-plugin-webui-auth-0.1.0.tgz#./tarballs/mtproto-relay-plugin-webui-auth-0.1.0.tgz::hash=ae9039&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
-  dependencies:
-    schemastery: "npm:^3.18.0"
-  peerDependencies:
-    cordis: ^4.0.0-rc.5
-  checksum: 10c0/11a16b44fde1a9136dc53e347d49463552826fd51e2a028cfa96c576611fc7baa9797ed9661751db4945b71527fc57411f1d7ad0752d26208dfa60d7fb6ae65c
-  languageName: node
-  linkType: hard
-
-"@mtproto-relay/plugin-webz@file:./tarballs/mtproto-relay-plugin-webz-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
-  version: 0.1.0
-  resolution: "@mtproto-relay/plugin-webz@file:./tarballs/mtproto-relay-plugin-webz-0.1.0.tgz#./tarballs/mtproto-relay-plugin-webz-0.1.0.tgz::hash=b1cb3d&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
-  dependencies:
-    schemastery: "npm:^3.18.0"
-  peerDependencies:
-    cordis: ^4.0.0-rc.5
-  checksum: 10c0/b796dadbd65632ac749a53dfe0130e2c2732f5b65d68f5b2a5b137d3e06807b962e76c5692bfd043d9be3c892598568cde0b23cb731326848f2148509d197c35
+  checksum: 10c0/7aa5d0f8bf9ecc5ebefbfcfbe62b9ede6577faeccfa12c0a583f3572e95f6cdbd163721c92038416087038c487c0c74121ff9fa6312679942c2ab3559114e836
   languageName: node
   linkType: hard
 
 "@mtproto-relay/qq-flash-transfer-bot@file:./tarballs/mtproto-relay-qq-flash-transfer-bot-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/qq-flash-transfer-bot@file:./tarballs/mtproto-relay-qq-flash-transfer-bot-0.1.0.tgz#./tarballs/mtproto-relay-qq-flash-transfer-bot-0.1.0.tgz::hash=1a850d&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/qq-flash-transfer-bot@file:./tarballs/mtproto-relay-qq-flash-transfer-bot-0.1.0.tgz#./tarballs/mtproto-relay-qq-flash-transfer-bot-0.1.0.tgz::hash=2c9180&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/84594f65bdf6d598331d27697e88c1a891af7315c2fcd14f92aa295150926d92add5c7ac09ac5412b6ba4777de8683753e252ae1ce2cfbb47cc8cf6410ef1a01
+  checksum: 10c0/f8d7d0f1811ac35186866b8d74bc23f57e8279b13c8f350b483276569a87c84a8bf245a34d491ae2f59cf282db6ebef2e2734b417d33c81aae8b4b3b68a2a2d6
   languageName: node
   linkType: hard
 
 "@mtproto-relay/satori-exporter@file:./tarballs/mtproto-relay-satori-exporter-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/satori-exporter@file:./tarballs/mtproto-relay-satori-exporter-0.1.0.tgz#./tarballs/mtproto-relay-satori-exporter-0.1.0.tgz::hash=7b0cd4&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/satori-exporter@file:./tarballs/mtproto-relay-satori-exporter-0.1.0.tgz#./tarballs/mtproto-relay-satori-exporter-0.1.0.tgz::hash=d24e26&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
-    "@mtproto-relay/update-store-memory": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     "@cordisjs/plugin-http": ^1.5.0
     "@satorijs/core": ^4.6.0
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/0eaae2cfb8f6a37b2a6a6a1feee092a6cb831c94dfe64e208c9528da30457e158db25273f5f849fa44c21a1271ee9e3dbd8be8da9a7738f5a5dd207cfce1e2cd
+  checksum: 10c0/0901739483a81cd06e482c84576ab9b3c1901b3cc522fa2dc843bd8ccc394e9ea2c8b1adabaa638e47d42132bcc56b42eadb1c15ae9824f78ea7f058b53ba34d
   languageName: node
   linkType: hard
 
 "@mtproto-relay/telegram-bot-api@file:./tarballs/mtproto-relay-telegram-bot-api-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/telegram-bot-api@file:./tarballs/mtproto-relay-telegram-bot-api-0.1.0.tgz#./tarballs/mtproto-relay-telegram-bot-api-0.1.0.tgz::hash=f35583&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/telegram-bot-api@file:./tarballs/mtproto-relay-telegram-bot-api-0.1.0.tgz#./tarballs/mtproto-relay-telegram-bot-api-0.1.0.tgz::hash=919a8f&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     "@cordisjs/plugin-database": ^4.0.0
     "@cordisjs/plugin-server": ^1.6.0
+    "@cordisjs/plugin-timer": ^1.1.2
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/06d031c58143fd6c563b060f16636deb0d905d7d61758b23fad524d55eb2c91788704c62e067ce969db3bd73d76749a04a49cd2ea9159dc6c4babab93228d8d1
+  checksum: 10c0/1e27eadf195af9ff9a6bc03090590ef528ed8722f0ab863eb68c85dbea32c0ad07d3daf3f4714774c59747a8f36097108f60a4f5d1caaa440093a30b40e76ade
   languageName: node
   linkType: hard
 
 "@mtproto-relay/telegram-resources@file:./tarballs/mtproto-relay-telegram-resources-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/telegram-resources@file:./tarballs/mtproto-relay-telegram-resources-0.1.0.tgz#./tarballs/mtproto-relay-telegram-resources-0.1.0.tgz::hash=a55330&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/telegram-resources@file:./tarballs/mtproto-relay-telegram-resources-0.1.0.tgz#./tarballs/mtproto-relay-telegram-resources-0.1.0.tgz::hash=690060&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtcute/core": "npm:^0.32.1"
     "@mtproto-relay/bridge": "npm:0.1.0"
@@ -1978,26 +1964,27 @@ __metadata:
     schemastery: "npm:^3.18.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/2e864b80b6f56df69937bede305c5bcd3ac300d6156b00abbffccaaa98274bb9fbbc4fd4df3a04c3721a939c91748ee2526b5cc7d18daf8dbecb9eeac2380cda
+  checksum: 10c0/fc2ad447e0fa5e33644b4cdd02ea4b9ee624e2097a4b91257d48145163f95dfbf3c11f260585abedd2e19543253402270d6175d9cab4522259be124713fd55a6
   languageName: node
   linkType: hard
 
 "@mtproto-relay/telegram-sticker-importer@file:./tarballs/mtproto-relay-telegram-sticker-importer-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/telegram-sticker-importer@file:./tarballs/mtproto-relay-telegram-sticker-importer-0.1.0.tgz#./tarballs/mtproto-relay-telegram-sticker-importer-0.1.0.tgz::hash=861bbf&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/telegram-sticker-importer@file:./tarballs/mtproto-relay-telegram-sticker-importer-0.1.0.tgz#./tarballs/mtproto-relay-telegram-sticker-importer-0.1.0.tgz::hash=2f056c&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/bridge": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     "@cordisjs/plugin-database": ^4.0.0
+    "@cordisjs/plugin-http": ^1.5.0
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/5d8f1a3fb81e2d1a0aa5ebe7ff95204844f7ef4dddf9dd705d76b28dd3d7463313b06b401150a38b6c3d47e97a9a777c8dc83013bb7f58cdc86500e4323f77ee
+  checksum: 10c0/dc2e811841dc536b6657b84f4e434224b1730fc80771eb166d145c6b40a3b9bac78ce3d8b3aab13bb5658813f18cc1f67e3446b938eb58a4b22babdda3ae63b7
   languageName: node
   linkType: hard
 
 "@mtproto-relay/test-suite@file:./tarballs/mtproto-relay-test-suite-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/test-suite@file:./tarballs/mtproto-relay-test-suite-0.1.0.tgz#./tarballs/mtproto-relay-test-suite-0.1.0.tgz::hash=9f04d8&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/test-suite@file:./tarballs/mtproto-relay-test-suite-0.1.0.tgz#./tarballs/mtproto-relay-test-suite-0.1.0.tgz::hash=d26a15&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@cordisjs/plugin-database": "npm:^4.1.1"
     "@cordisjs/plugin-database-sqlite": "patch:@cordisjs/plugin-database-sqlite@npm%3A5.1.1#~/.yarn/patches/@cordisjs-plugin-database-sqlite-npm-5.1.1-4045a03a61.patch"
@@ -2031,42 +2018,43 @@ __metadata:
     cordis-webui-react: "npm:0.1.0"
     long: "npm:^5.3.2"
     node-telegram-bot-api: "npm:^1.2.0"
-  checksum: 10c0/0992b685a7595836bd9b8bd3568ad162e13234f816189d001dc3ec7ce2474c770a8a973d17ec55061bce0c072c66677cb4e5ab3b33502431828fc78f9f47545c
+  checksum: 10c0/17a59c2d0c6ee298bbd31a78ed0855ec310ed3e2e56e8ca231c8f269241d768e70c999f998cb0053d1da65eabcf30ee86d6521eb625d542ee22a92a9c12f8f2e
   languageName: node
   linkType: hard
 
 "@mtproto-relay/update-store-database@file:./tarballs/mtproto-relay-update-store-database-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/update-store-database@file:./tarballs/mtproto-relay-update-store-database-0.1.0.tgz#./tarballs/mtproto-relay-update-store-database-0.1.0.tgz::hash=d04f6c&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/update-store-database@file:./tarballs/mtproto-relay-update-store-database-0.1.0.tgz#./tarballs/mtproto-relay-update-store-database-0.1.0.tgz::hash=f886bb&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@msgpack/msgpack": "npm:^3.1.3"
     "@mtproto-relay/update-store": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     "@cordisjs/plugin-database": ^4.0.0
+    "@cordisjs/plugin-timer": ^1.1.2
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/b900d4e868c626bb13a775c17286af5969275f955345276031a1d84f9fcc788b48eb72bfa05be456d3621322fc3c4154ed0da511fb560fd8ed7ff9d7a118582c
+  checksum: 10c0/412b8faed4f2e8a7fccc2b2c747a1a5a4a99de6a2c05c84d67d74937b1a00a30aa41b58c05cbb9bdfd2f9e0dcf177b547f872c83b4f79944da617f313af179a5
   languageName: node
   linkType: hard
 
 "@mtproto-relay/update-store-memory@file:./tarballs/mtproto-relay-update-store-memory-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/update-store-memory@file:./tarballs/mtproto-relay-update-store-memory-0.1.0.tgz#./tarballs/mtproto-relay-update-store-memory-0.1.0.tgz::hash=f68f59&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/update-store-memory@file:./tarballs/mtproto-relay-update-store-memory-0.1.0.tgz#./tarballs/mtproto-relay-update-store-memory-0.1.0.tgz::hash=ac9d1d&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
     "@mtproto-relay/update-store": "npm:0.1.0"
     schemastery: "npm:^3.18.0"
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/ebc322d48b3ce8ada695c62a5f11dc5fcdb62cef35616a2f76eb016a7c9be53ad6c1b97716062660206ca7aa2ef2268b4afc7bd6cf833f4f910511d1c8af9bed
+  checksum: 10c0/5862ad66bf5061a6c24c47802b2a9283ff2c238f0229fe65915b69226323e1393bcf18115d39a0370cd76f1f0977669ff5472b0fbcd37a9372185ec280dcac30
   languageName: node
   linkType: hard
 
 "@mtproto-relay/update-store@file:./tarballs/mtproto-relay-update-store-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "@mtproto-relay/update-store@file:./tarballs/mtproto-relay-update-store-0.1.0.tgz#./tarballs/mtproto-relay-update-store-0.1.0.tgz::hash=9e78f8&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "@mtproto-relay/update-store@file:./tarballs/mtproto-relay-update-store-0.1.0.tgz#./tarballs/mtproto-relay-update-store-0.1.0.tgz::hash=05307b&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   peerDependencies:
     cordis: ^4.0.0-rc.5
-  checksum: 10c0/78a4cd508048918929d472dd55a4c98772fe5e0f23b53dd4d0987ced984815e4eb5359dc71bab3c6cc45e09505fb61d594a474571298bfc59133f44196310673
+  checksum: 10c0/f65520c664a9eafe5499d0d86e8f06dd2b3326d8f0122dcb139fbf4d3347c0b014d9f04c74e9d8998b4634264ffbf3861bd6cab1bc55dbce290e43a4362f8b0a
   languageName: node
   linkType: hard
 
@@ -2701,13 +2689,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/luxon@npm:~3.7.0":
-  version: 3.7.6
-  resolution: "@types/luxon@npm:3.7.6"
-  checksum: 10c0/135c55910d8f4fb615cbfaa93b173e57e3eed9731da683005acdb84dba5ece5dbbf56cc82330015ccf5247a6e84fefbb2e2ebe255c957636f604f79efacb4214
-  languageName: node
-  linkType: hard
-
 "@types/node@npm:*, @types/node@npm:>=13.7.0":
   version: 26.6.6
   resolution: "@types/node@npm:26.6.6"
@@ -3073,9 +3054,8 @@ __metadata:
 
 "cordis-webui-react@file:./tarballs/cordis-webui-react-0.1.0.tgz::locator=%40cordisjs%2Fboilerplate%40workspace%3A.":
   version: 0.1.0
-  resolution: "cordis-webui-react@file:./tarballs/cordis-webui-react-0.1.0.tgz#./tarballs/cordis-webui-react-0.1.0.tgz::hash=e672cb&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
+  resolution: "cordis-webui-react@file:./tarballs/cordis-webui-react-0.1.0.tgz#./tarballs/cordis-webui-react-0.1.0.tgz::hash=eb7b38&locator=%40cordisjs%2Fboilerplate%40workspace%3A."
   dependencies:
-    "@cordisjs/fetch-file": "npm:^1.0.3"
     "@cordisjs/muon": "npm:^0.2.2"
     "@simplewebauthn/browser": "npm:^13.1.0"
     "@tanstack/react-virtual": "npm:^3.13.48"
@@ -3085,11 +3065,10 @@ __metadata:
     react: "npm:^19.2.0"
     react-dom: "npm:^19.2.0"
     schemastery: "npm:^3.18.0"
-    sonner: "npm:^2.0.7"
   peerDependencies:
     "@cordisjs/plugin-server": ^1.7.0
     cordis: 4.0.0-rc.7
-  checksum: 10c0/f241c4a5f40ab699f24e141aaae69facab2157f75519295240f18299e807a783bbbbac1827db627e46c01cea8108a714f3fd9d11538719c373291567f1fd3353
+  checksum: 10c0/5ada7d7fd0bf7ca9684f168f0146f95218fa16d145f9a83d4d9db2a5770c535296539a18e707f6d14155985a10e052ca6ba0cc6bdb52e52fa12b63d8ee949248
   languageName: node
   linkType: hard
 
@@ -3155,16 +3134,6 @@ __metadata:
     buffer:
       optional: true
   checksum: 10c0/61b36f9be3ade1bea49bd45a7e59ecbe1c2d75f043425680dcb37ebf753be65517c41bc3d485d63b2016d7c7fa5669854d366775e18fe698c95de27e27c41528
-  languageName: node
-  linkType: hard
-
-"cron@npm:^4.4.0":
-  version: 4.4.0
-  resolution: "cron@npm:4.4.0"
-  dependencies:
-    "@types/luxon": "npm:~3.7.0"
-    luxon: "npm:~3.7.0"
-  checksum: 10c0/e3762fda4a9a2404ac2e54e1104a3c6c695747e14b2321bbc5531aa1192c75a319075695fcaf68b6927e0ffd877b5454f314c680f6586db1a78b2c25b76b8a32
   languageName: node
   linkType: hard
 
@@ -4359,13 +4328,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"luxon@npm:~3.7.0":
-  version: 3.7.2
-  resolution: "luxon@npm:3.7.2"
-  checksum: 10c0/ed8f0f637826c08c343a29dd478b00628be93bba6f068417b1d8896b61cb61c6deacbe1df1e057dbd9298334044afa150f9aaabbeb3181418ac8520acfdc2ae2
-  languageName: node
-  linkType: hard
-
 "math-intrinsics@npm:^1.1.0":
   version: 1.1.0
   resolution: "math-intrinsics@npm:1.1.0"
@@ -5329,20 +5291,6 @@ __metadata:
     ip-address: "npm:^10.1.1"
     smart-buffer: "npm:^4.2.0"
   checksum: 10c0/9ac7f4329ed064585975206d9582119a1f168b249dd6119a939f839e0ea7a590d4fdccff9a4112f13b478177207959096f70224f021eaeb3ce69bc8129f80ef4
-  languageName: node
-  linkType: hard
-
-"sonner@npm:^2.0.7":
-  version: 2.0.8
-  resolution: "sonner@npm:2.0.8"
-  peerDependencies:
-    "@types/react": ^18.0.0 || ^19.0.0
-    react: ^18.0.0 || ^19.0.0 || ^19.0.0-rc
-    react-dom: ^18.0.0 || ^19.0.0 || ^19.0.0-rc
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/cc271f78dca7e7d7ce34a724883f3292ba671b5ed3d41732430df28c38a8f6a47e8e59da5fdd0b258ac07136db0cdaf02f8cda9afb9cc9f12d81b6c319b427f7
   languageName: node
   linkType: hard
 
