@@ -1,6 +1,6 @@
 {
   inputs.crossgram = {
-    url = "github:std-microblock/crossgram";
+    url = "github:std-microblock/crossgram/pull/34/head";
     flake = false;
   };
   outputs = inputs@{

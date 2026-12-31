@@ -3,15 +3,16 @@
     "crossgram": {
       "flake": false,
       "locked": {
-        "lastModified": 1798310984,
-        "narHash": "sha256-K+JyGb4N7ub1mMtx93z+Xx5fQ2K4SVp9OCGnAazIJt0=",
+        "lastModified": 1798742657,
+        "narHash": "sha256-qx+1umncs+BMcpFzD2WpFYuPHKEWGN9EZhytLv6Y+U4=",
         "owner": "std-microblock",
         "repo": "crossgram",
-        "rev": "29cc45dcdbed3e414f01c9d8544283adc0d3dd63",
+        "rev": "809a0e76dcab3ddd189096e086c607cc82b94ec9",
         "type": "github"
       },
       "original": {
         "owner": "std-microblock",
+        "ref": "pull/34/head",
         "repo": "crossgram",
         "type": "github"
       }
